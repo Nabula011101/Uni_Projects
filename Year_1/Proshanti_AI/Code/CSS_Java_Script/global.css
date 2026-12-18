@@ -1,0 +1,266 @@
+/* Global styles used by every page on the website */
+
+* {
+    margin: 0; /* removes default browser spacing */
+    padding: 0; /* removes default inside spacing */
+    box-sizing: border-box; /* includes padding and border inside the set width */
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif; /* keeps the text simple and readable */
+    background: linear-gradient(135deg, #fff3e8 0%, #f9fcff 45%, #e6f3ff 100%); /* adds the soft orange and blue page background */
+    color: #173153; /* sets the main dark text colour */
+    line-height: 1.6; /* gives text more breathing space */
+}
+
+img {
+    max-width: 100%; /* stops images from overflowing their container */
+    display: block; /* removes the small gap under images */
+}
+
+a {
+    color: inherit;
+}
+
+/* Main wrapper keeps the website centred on the page */
+.site-shell {
+    width: 97%; /* lets the website use most of the browser width */
+    max-width: 1450px; /* stops the layout becoming too stretched on large screens */
+    margin: 2px auto 28px; /* centres the whole website */
+}
+
+/* Header contains the logo box, navigation box, and login button */
+.site-header {
+    display: flex; /* places logo, menu, and login in one row */
+    justify-content: space-between; /* spreads the header sections apart */
+    align-items: center; /* aligns items neatly in the middle */
+    flex-wrap: wrap; /* allows the header to move onto another line if needed */
+    gap: 10px; /* keeps space between header sections */
+    padding: 8px 16px; /* adds space inside the header */
+    background-color: #ffffff;
+    border: 1px solid #c8c8c8;
+    border-radius: 18px;
+    box-shadow: 0 8px 20px rgba(30, 30, 30, 0.10);
+}
+
+/* Logo box separates the Proshanti AI brand from the menu */
+.brand {
+    display: flex; /* places the logo image beside the text */
+    align-items: center; /* keeps logo and text aligned */
+    gap: 8px; /* adds space between logo and wording */
+    padding: 4px 12px;
+    border: 1px solid #c8c8c8;
+    border-radius: 14px;
+    background-color: #ffffff;
+    box-shadow: 0 0 18px rgba(242, 166, 90, 0.22), 0 10px 24px rgba(30, 30, 30, 0.18);
+    text-decoration: none;
+    font-weight: 700;
+    transition: transform 0.4s ease, box-shadow 0.4s ease; /* makes the hover effect smooth */
+}
+
+.brand:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 0 24px rgba(242, 166, 90, 0.28), 0 12px 26px rgba(30, 30, 30, 0.20);
+}
+
+.brand-logo {
+    width: 40px;
+    height: 40px;
+    object-fit: contain;
+}
+
+.brand-text {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.1;
+}
+
+.brand-text span:first-child {
+    color: #4a90d9;
+    font-size: 20px;
+}
+
+.brand-text span:last-child {
+    color: #111111;
+    font-size: 15px;
+}
+
+.nav-toggle {
+    display: none;
+}
+
+/* Navigation box gives the menu its own clear boundary */
+.main-nav {
+    flex: 1; /* lets the navigation take the middle space */
+    display: flex; /* helps centre the navigation list */
+    justify-content: center; /* keeps the menu in the centre */
+}
+
+.main-nav ul {
+    display: flex; /* places navigation links in a row */
+    justify-content: center; /* centres the menu links */
+    flex-wrap: wrap; /* lets menu items wrap if the screen is smaller */
+    gap: 8px; /* controls space between menu buttons */
+    padding: 6px;
+    border: 1px solid #c8c8c8;
+    border-radius: 14px;
+    background-color: #ffffff;
+    box-shadow: 0 6px 14px rgba(30, 30, 30, 0.09);
+    list-style: none; /* removes bullet points from the navigation list */
+}
+
+/* Each menu item has its own border so the options are easier to see */
+.main-nav a,
+.login-link {
+    display: inline-block; /* makes padding and hover effects work properly */
+    padding: 6px 13px; /* keeps the navbar compact but adds a little more height */
+    border: 2px solid transparent; /* keeps the size steady during hover */
+    border-radius: 20px; /* makes the menu buttons rounded */
+    color: #223a5e;
+    background-color: transparent;
+    text-decoration: none;
+    font-weight: 700;
+    transition: background-color 0.42s ease, color 0.42s ease, transform 0.42s ease, box-shadow 0.42s ease, border-color 0.42s ease; /* smooths the menu animation */
+}
+
+.main-nav a:hover,
+.login-link:hover {
+    color: #111111;
+    background-color: #e4eef3;
+    border: 1px solid #ffffff;
+    transform: translateY(-0.5px);
+    box-shadow: 0 0 0 1px #ffffff, 0 0 0 3px rgba(255, 176, 111, 0.42), 0 0 16px rgba(255, 176, 111, 0.28), 0 12px 26px rgba(30, 30, 30, 0.30);
+}
+
+.main-nav a.active,
+.login-link.active {
+    color: #111111;
+    background-color: #e4eef3;
+    border: 1px solid #ffffff;
+    transform: translateY(-0.5px);
+    box-shadow: 0 0 0 1px #ffffff, 0 0 0 3px rgba(255, 176, 111, 0.42), 0 0 16px rgba(255, 176, 111, 0.28), 0 12px 26px rgba(30, 30, 30, 0.30);
+}
+
+.login-link {
+    min-width: 88px;
+    text-align: center;
+    border: 1px solid #c8c8c8;
+    border-radius: 14px;
+    background-color: #ffffff;
+    box-shadow: 0 6px 14px rgba(30, 30, 30, 0.10);
+}
+
+/* Main content box is shared by all pages */
+.site-main {
+    min-height: 520px; /* gives pages enough height even with short content */
+    margin-top: 16px; /* separates the main section from the header */
+    padding: 30px; /* adds inner space around page content */
+    background-color: #ffffff;
+    border: 1px solid #c8c8c8;
+    border-radius: 20px;
+    box-shadow: 0 8px 20px rgba(30, 30, 30, 0.10);
+}
+
+.page-title {
+    margin-bottom: 12px;
+    color: #1c304a;
+    font-size: 38px;
+    line-height: 1.15;
+}
+
+.intro-text {
+    max-width: 760px;
+    color: #546b88;
+    font-size: 18px;
+}
+
+/* Shared button style used for main actions */
+.button,
+button.primary {
+    display: inline-block; /* makes links act like buttons */
+    padding: 12px 22px; /* gives buttons a comfortable clickable area */
+    border: 0; /* removes default button border */
+    border-radius: 20px; /* makes buttons rounded */
+    color: #ffffff;
+    background: linear-gradient(to right, #046b99, #2d7edd);
+    font: inherit;
+    font-weight: 700;
+    text-decoration: none;
+    cursor: pointer;
+    transition: background-color 0.4s ease, color 0.4s ease, transform 0.4s ease, box-shadow 0.4s ease, border-color 0.4s ease;
+}
+
+.button.secondary {
+    color: #1c304a;
+    background: linear-gradient(to right, #ffffff, #f4faff);
+    border: 1px solid #046b99;
+}
+
+.button:hover,
+button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 22px rgba(28, 48, 74, 0.22);
+}
+
+/* Footer contains the privacy link and social media icons */
+.site-footer {
+    display: flex; /* places footer text and icons in one row */
+    justify-content: space-between; /* separates the privacy link and social icons */
+    align-items: center; /* aligns footer content neatly */
+    flex-wrap: wrap; /* lets footer content wrap on smaller screens */
+    gap: 16px;
+    margin-top: 16px;
+    padding: 22px 26px;
+    color: #ffffff;
+    background: linear-gradient(to right, #046b99, #2d7edd);
+    border-radius: 18px;
+}
+
+.footer-meta,
+.socials {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 14px;
+}
+
+.footer-meta a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 700;
+}
+
+.socials a {
+    width: 30px; /* controls the white circle size */
+    height: 30px; /* keeps social icon boxes equal */
+    display: flex; /* centres the icon inside the circle */
+    align-items: center; /* centres icon vertically */
+    justify-content: center; /* centres icon horizontally */
+    border-radius: 50%;
+    background-color: #ffffff;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.socials a:hover {
+    transform: scale(1.12);
+    box-shadow: 0 8px 18px rgba(0, 35, 80, 0.32);
+}
+
+.socials img {
+    width: 21px;
+    height: 21px;
+    object-fit: contain;
+}
+
+/* Hides labels/headings visually but keeps them useful for screen readers */
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+}
+
+/* Removes the browser outline after clicking dropdown headings */
+summary:focus {
+    outline: none;
+}

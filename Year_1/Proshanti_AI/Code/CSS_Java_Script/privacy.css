@@ -1,0 +1,81 @@
+/* Privacy page styles */
+
+.privacy-page {
+    max-width: 1240px; /* keeps the privacy page wide but readable */
+    margin: auto; /* centres the privacy content */
+}
+
+/* Hero section introduces the privacy page */
+.privacy-hero {
+    display: grid; /* places privacy text and image beside each other */
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); /* adjusts hero columns for different screen sizes */
+    gap: 20px; /* adds space between the text and image */
+    align-items: center; /* aligns the hero content vertically */
+    margin-bottom: 26px; /* separates the hero from the privacy cards */
+}
+
+.privacy-copy .intro-text {
+    font-style: italic;
+}
+
+.privacy-visual img {
+    max-height: 220px;
+    margin: auto;
+    object-fit: contain;
+}
+
+/* Top privacy cards stay equal, with contact information below */
+.privacy-grid {
+    display: grid; /* lays out the privacy cards neatly */
+    grid-template-columns: 1fr 1fr; /* keeps the first two cards equal */
+    gap: 18px; /* adds space between the cards */
+}
+
+.privacy-card {
+    padding: 22px; /* adds space inside each privacy card */
+    border: 1px solid #d5e3f2;
+    border-radius: 16px;
+    background-color: #f7fbff;
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease; /* smooths the card hover effect */
+}
+
+.privacy-card:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 4px 10px rgba(28, 48, 74, 0.08);
+}
+
+.privacy-card-heading {
+    display: flex; /* places the icon and heading in one row */
+    justify-content: center; /* centres the card heading content */
+    align-items: center; /* aligns icon and heading vertically */
+    gap: 14px; /* adds space between icon and heading */
+    margin-bottom: 14px;
+}
+
+.icon-badge img {
+    width: 48px;
+    height: 48px;
+    object-fit: contain;
+}
+
+.privacy-card h2 {
+    color: #1c304a;
+    font-size: 22px;
+}
+
+.privacy-card p {
+    color: #546b88;
+}
+
+/* Contact information is a standalone bottom card */
+.contact-card {
+    grid-column: 1 / -1; /* makes contact information stretch across both columns */
+}
+
+.contact-card a {
+    color: #046b99;
+    font-weight: 700;
+    text-decoration: none;
+}
+

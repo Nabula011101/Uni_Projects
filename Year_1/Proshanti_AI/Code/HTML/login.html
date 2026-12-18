@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Login page for the Proshanti AI student wellbeing website prototype.">
+    <title>Proshanti AI | Login</title>
+    <link rel="icon" type="image/png" href="../Logos_images/Logo/Proshanti_AI.png">
+    <link rel="stylesheet" href="../CSS_Java_Script/global.css">
+    <link rel="stylesheet" href="../CSS_Java_Script/login.css">
+</head>
+
+<body>
+    <div class="site-shell">
+        <header class="site-header">
+            <a class="brand" href="index.html" aria-label="Proshanti AI home page">
+                <img class="brand-logo" src="../Logos_images/Logo/Proshanti_AI.png" alt="Proshanti AI logo">
+                <span class="brand-text"><span>Proshanti</span><span>AI</span></span>
+            </a>
+            <nav class="main-nav" id="primary-navigation" aria-label="Main navigation">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="chatbot.html">AI Chat</a></li>
+                    <li><a href="calculator.html">Stress Calculator</a></li>
+                    <li><a href="trends.html">Trends</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+            </nav>
+            <a class="login-link active" aria-current="page" href="login.html">Login</a>
+        </header>
+
+        <main class="site-main" id="main-content">
+            <section class="login-page" aria-labelledby="login-title">
+                <div class="login-layout">
+                    <div class="login-notice" data-login-note>
+                        <p><strong>Note:</strong> This login page is for demonstration only. It does not create real
+                            accounts or store any personal information.</p>
+                        <button type="button" data-login-note-close>OK</button>
+                    </div>
+
+                    <form class="login-panel" data-login-form>
+                        <h1 id="login-title" class="page-title">Log in to Your Account</h1>
+                        <div class="field">
+                            <label class="sr-only" for="login-email">Email address</label>
+                            <div class="input-with-icon">
+                                <img src="../Logos_images/Logo/Cards/Email.png" alt="Email icon" aria-hidden="true">
+                                <input id="login-email" name="email" type="email" placeholder="Email Address"
+                                    autocomplete="email" required>
+                            </div>
+                        </div>
+
+                        <div class="field">
+                            <label class="sr-only" for="login-password">Password</label>
+                            <div class="input-with-icon">
+                                <img src="../Logos_images/Logo/Cards/Password.png" alt="Password icon" aria-hidden="true">
+                                <input id="login-password" name="password" type="password" placeholder="Password"
+                                    autocomplete="current-password" minlength="6" required>
+                            </div>
+                        </div>
+
+                        <div class="form-actions"><button class="primary" type="submit">Log in</button></div>
+                        <a class="forgot-link" href="contact.html">Forgot Password?</a>
+                        <a class="account-link" href="contact.html">Don't have an account?</a>
+                        <a class="signup-button" href="contact.html">Sign up</a>
+                        <p class="form-message" data-login-message aria-live="polite"></p>
+                    </form>
+
+                    <div class="login-visual" aria-hidden="true">
+                    <img src="../Logos_images/Images/login.webp" alt="Student using a laptop on the login page">
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer class="site-footer">
+            <div class="footer-meta"><a href="privacy.html">Privacy Policy</a><span>&copy;2026 Proshanti AI</span></div>
+            <div class="socials" role="group" aria-label="Social media links"><a href="mailto:contact@proshantiai.com"
+aria-label="Gmail"><img src="../Logos_images/Logo/Footer/Gmail_icon.png" alt="Gmail icon"></a><a
+                    href="https://www.linkedin.com/" aria-label="LinkedIn"><img
+src="../Logos_images/Logo/Footer/linkedin_icon.png" alt="LinkedIn icon"></a><a href="https://www.facebook.com/"
+aria-label="Facebook"><img src="../Logos_images/Logo/Footer/Facebook_icon.png" alt="Facebook icon"></a><a
+href="https://x.com/" aria-label="X"><img src="../Logos_images/Logo/Footer/X_Icon.png" alt="X icon"></a><a
+                    href="https://wa.me/447000000000" aria-label="WhatsApp"><img
+src="../Logos_images/Logo/Footer/Whatsapp_icon.png" alt="WhatsApp icon"></a><a href="https://www.instagram.com/"
+aria-label="Instagram"><img src="../Logos_images/Logo/Footer/Instegram_icon.png" alt="Instagram icon"></a></div>
+        </footer>
+    </div>
+    <script src="../CSS_Java_Script/script.js"></script>
+</body>
+
+</html>
+
+
+

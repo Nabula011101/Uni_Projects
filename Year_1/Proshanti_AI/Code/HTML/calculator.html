@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Proshanti AI | Stress Calculator</title>
+    <link rel="icon" type="image/png" href="../Logos_images/Logo/Proshanti_AI.png">
+    <link rel="stylesheet" href="../CSS_Java_Script/global.css">
+    <link rel="stylesheet" href="../CSS_Java_Script/calculator.css">
+</head>
+
+<body>
+    <div class="site-shell">
+        <header class="site-header">
+            <a class="brand" href="index.html"><img class="brand-logo" src="../Logos_images/Logo/Proshanti_AI.png"
+                    alt="Proshanti AI logo"><span class="brand-text"><span>Proshanti</span><span>AI</span></span></a>
+            <nav class="main-nav" aria-label="Main navigation">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="chatbot.html">AI Chat</a></li>
+                    <li><a class="active" href="calculator.html">Stress Calculator</a></li>
+                    <li><a href="trends.html">Trends</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+            </nav>
+            <a class="login-link" href="login.html">Login</a>
+        </header>
+
+        <main class="site-main">
+            <section class="calculator-page">
+                <!-- The disclaimer makes it clear this page gives a simple estimate, not a medical result. -->
+                <div class="calculator-disclaimer" data-calculator-disclaimer>
+                    <div>
+                        <strong>Note:</strong>
+                        <span>This is not a medical tool. It provides a simple estimate to help you reflect on your
+                            wellbeing and recognise when you might need extra support.
+                        </span>
+                    </div>
+                    <button class="disclaimer-ok" type="button" data-dismiss-calculator-disclaimer>OK</button>
+                </div>
+
+                <header class="calculator-intro">
+                    <h1 class="page-title">Stress & Burnout Calculator</h1>
+                    <p>Answer a few quick questions to get a simple estimate of your stress level and some helpful
+                        suggestions.</p>
+                </header>
+
+                <div class="calculator-layout">
+                    <!-- The form stays short so the page is easy for students to complete quickly. -->
+                    <form class="calculator-panel" data-calculator-form>
+                        <h2>Quick stress check</h2>
+
+                        <fieldset>
+                            <legend>How often do you feel overwhelmed?</legend>
+                            <div class="option-grid">
+                                <label class="option-pill"><input type="radio" name="overwhelmed" value="1"
+                                        checked><span>Rarely</span></label>
+                                <label class="option-pill"><input type="radio" name="overwhelmed"
+                                        value="2"><span>Sometimes</span></label>
+                                <label class="option-pill"><input type="radio" name="overwhelmed"
+                                        value="3"><span>Often</span></label>
+                            </div>
+                        </fieldset>
+
+                        <div class="range-row">
+                            <label for="sleep">How many hours do you sleep each night?</label>
+                            <input id="sleep" data-sleep type="range" name="sleep" min="3" max="10" value="6">
+                            <div class="range-labels">
+                                <span>3 hours</span>
+                                <strong data-sleep-value>6 hours</strong>
+                                <span>10 hours</span>
+                            </div>
+                        </div>
+
+                        <fieldset>
+                            <legend>How does your workload feel right now?</legend>
+                            <div class="option-grid">
+                                <label class="option-pill"><input type="radio" name="workload"
+                                        value="1"><span>Light</span></label>
+                                <label class="option-pill"><input type="radio" name="workload" value="2"
+                                        checked><span>Busy</span></label>
+                                <label class="option-pill"><input type="radio" name="workload"
+                                        value="3"><span>Heavy</span></label>
+                            </div>
+                        </fieldset>
+
+                        <button class="primary" type="submit">Check my stress level</button>
+                    </form>
+
+                    <aside class="calculator-visual" aria-label="Student wellbeing illustration">
+                    <img src="../Logos_images/Images/stress_calculator.webp"
+                            alt="Illustration of stress and student wellbeing support">
+                    </aside>
+                </div>
+
+                <!-- Result section is placed below the calculator so users can read the full summary clearly. -->
+                <section class="result-panel" aria-live="polite">
+                    <div>
+                        <span class="result-label">Result</span>
+                        <h2>Your stress level is <strong data-stress-level>Moderate</strong></h2>
+                        <div class="meter" role="img" aria-label="Stress level meter"><span data-stress-bar
+                                style="width: 54%"></span></div>
+                    </div>
+                    <div class="wellbeing-summary">
+                        <span class="result-label">Personal wellbeing summary</span>
+                        <p data-stress-problem>Your answers suggest you may be under noticeable pressure, which can
+                            affect sleep, focus, motivation, and mood.</p>
+                        <p data-stress-solution>Try short breaks, a steady sleep routine, and asking for support early
+                            before stress builds further.</p>
+                    </div>
+                </section>
+            </section>
+        </main>
+
+        <footer class="site-footer">
+            <div class="footer-meta"><a href="privacy.html">Privacy Policy</a><span>&copy;2026 Proshanti AI</span></div>
+            <div class="socials"><a href="mailto:contact@proshantiai.com" aria-label="Gmail"><img
+src="../Logos_images/Logo/Footer/Gmail_icon.png" alt="Gmail icon"></a><a href="https://www.linkedin.com/"
+aria-label="LinkedIn"><img src="../Logos_images/Logo/Footer/linkedin_icon.png" alt="LinkedIn icon"></a><a
+                    href="https://www.facebook.com/" aria-label="Facebook"><img
+src="../Logos_images/Logo/Footer/Facebook_icon.png" alt="Facebook icon"></a><a href="https://x.com/"
+aria-label="X"><img src="../Logos_images/Logo/Footer/X_Icon.png" alt="X icon"></a><a
+                    href="https://wa.me/447000000000" aria-label="WhatsApp"><img
+src="../Logos_images/Logo/Footer/Whatsapp_icon.png" alt="WhatsApp icon"></a><a href="https://www.instagram.com/"
+aria-label="Instagram"><img src="../Logos_images/Logo/Footer/Instegram_icon.png" alt="Instagram icon"></a></div>
+        </footer>
+    </div>
+    <script src="../CSS_Java_Script/script.js"></script>
+</body>
+
+</html>
+
+
+

@@ -1,0 +1,143 @@
+/* Homepage styles */
+
+
+@keyframes fadeUpSoft {
+    from {
+        opacity: 0;
+        transform: translateY(8px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Banner section introduces the main purpose of the website */
+.home-hero {
+    display: grid;
+    /* places the hero text and image beside each other */
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    /* lets the layout adjust to the screen size */
+    gap: 28px;
+    /* adds space between the text and image */
+    align-items: start;
+    /* keeps both hero sections aligned from the top */
+}
+
+.hero-copy h1 {
+    margin-bottom: 16px;
+    color: #1c304a;
+    font-size: 38px;
+    line-height: 1.15;
+    animation: fadeUpSoft 0.9s ease-out;
+}
+
+.hero-copy p {
+    max-width: 560px;
+    font-size: 18px;
+    animation: fadeUpSoft 1.1s ease-out 0.15s both;
+}
+
+.button-row {
+    display: flex;
+    /* keeps the two main buttons on one row when possible */
+    flex-wrap: wrap;
+    /* allows buttons to wrap if there is not enough space */
+    gap: 12px;
+    /* adds space between the buttons */
+    margin-top: 58px;
+    /* moves the buttons lower in the hero area */
+}
+
+/* Hero image is kept plain so it feels like an illustration, not a card */
+.hero-image {
+    padding: 10px;
+}
+
+.hero-image img {
+    max-height: 360px;
+    margin: auto;
+    object-fit: contain;
+}
+
+
+/* Feature cards link to the three main tools */
+.feature-grid,
+.mini-stats {
+    display: grid;
+    /* arranges cards into neat columns */
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    /* changes card columns based on space */
+    gap: 18px;
+    /* keeps equal space between cards */
+    margin-top: 26px;
+    /* separates cards from the hero section */
+}
+
+.feature-card,
+.mini-card {
+    padding: 22px;
+    /* adds space inside each card */
+    border: 1px solid #d5e3f2;
+    border-radius: 16px;
+    background-color: #f7fbff;
+    text-decoration: none;
+    transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+    /* makes card hover smooth */
+}
+
+.feature-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 14px rgba(28, 48, 74, 0.10);
+}
+
+.mini-card[open] {
+    box-shadow: 0 6px 14px rgba(28, 48, 74, 0.12);
+}
+
+.icon-badge img {
+    width: 54px;
+    height: 54px;
+    margin-bottom: 12px;
+    object-fit: contain;
+}
+
+.feature-card h2 {
+    margin-bottom: 8px;
+    color: #1c304a;
+    font-size: 22px;
+}
+
+.feature-card p,
+.mini-card p {
+    color: #546b88;
+}
+
+/* Dropdown cards give extra information only when the user opens them */
+.mini-card summary {
+    cursor: pointer;
+    color: #1c304a;
+    font-weight: 700;
+    list-style: none;
+}
+
+.mini-card p {
+    margin-top: 10px;
+}
+
+/* Plus sign shows that the homepage cards can open */
+.mini-card summary::after {
+    content: "+";
+    float: right;
+    color: #ff963f;
+    font-weight: 700;
+}
+
+.mini-card[open] summary::after {
+    content: "-";
+}
+
+.mini-card summary::-webkit-details-marker {
+    display: none;
+}

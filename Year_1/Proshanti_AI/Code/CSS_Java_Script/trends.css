@@ -1,0 +1,192 @@
+/* Trends page styles */
+
+.trends-page {
+    max-width: 1240px; /* keeps the trends content wide but readable */
+    margin: auto; /* centres the trends page */
+}
+
+/* Hero section explains why student mental health trends matter */
+.trends-hero {
+    display: grid; /* places trend text and image beside each other */
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); /* adapts the hero layout to screen size */
+    gap: 24px; /* adds space between hero columns */
+    align-items: start; /* aligns the hero content from the top */
+    margin-bottom: 24px; /* separates the hero from the trend cards */
+}
+
+.trends-visual img {
+    max-height: 360px;
+    margin: auto;
+    object-fit: contain;
+}
+
+.trend-stack,
+.trend-notes {
+    display: grid; /* stacks the trend cards and notes neatly */
+    gap: 14px; /* adds space between trend items */
+    margin-top: 20px; /* separates trend blocks from content above */
+}
+
+/* Trend cards open to show more explanation */
+.trend-card {
+    border: 1px solid #d5e3f2;
+    border-radius: 16px;
+    background-color: #f7fbff;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease; /* makes the dropdown card effect smooth */
+}
+
+.trend-card:hover,
+.trend-card[open] {
+    box-shadow: 0 6px 14px rgba(28, 48, 74, 0.12);
+}
+
+.trend-card summary {
+    display: grid; /* places icon, title, and percentage in one row */
+    grid-template-columns: 58px 1fr auto; /* gives the icon and percentage their own spaces */
+    gap: 14px; /* adds space inside the summary row */
+    align-items: center; /* aligns icon, text, and percentage */
+    padding: 16px; /* makes the dropdown heading easier to click */
+    cursor: pointer;
+    list-style: none;
+}
+
+.trend-card summary img {
+    width: 50px;
+    height: 50px;
+    object-fit: contain;
+}
+
+.trend-card summary span,
+.trend-card summary strong,
+.trend-detail summary {
+    color: #1c304a;
+    font-weight: 700;
+}
+
+.trend-card p {
+    padding: 0 18px 12px 88px;
+    color: #546b88;
+}
+
+/* External links keep their colour but get a small shadow on hover */
+.trend-card a {
+    display: inline-block;
+    margin: 0 18px 18px 88px;
+    padding: 8px 14px;
+    border-radius: 18px;
+    color: #ffffff;
+    background-color: #046b99;
+    text-decoration: none;
+    font-weight: 700;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.trend-card a:hover {
+    background-color: #2d7edd;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 16px rgba(28, 48, 74, 0.18);
+}
+
+.trend-meter {
+    height: 12px; /* controls the thickness of the trend percentage bar */
+    margin: 4px 18px 14px 88px;
+    border-radius: 20px;
+    background-color: #d5e3f2;
+    overflow: hidden;
+}
+
+.trend-meter span {
+    display: block;
+    width: 50%;
+    height: 100%;
+    background: linear-gradient(to right, #ffb06f, #2d7edd);
+}
+
+/* Extra dropdown notes use a softer dropdown-card style */
+.trend-detail {
+    padding: 18px; /* adds space inside the smaller dropdown notes */
+    border: 1px solid #d5e3f2;
+    border-radius: 16px;
+    background-color: #f7fbff;
+    transition: background-color 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+.trend-detail[open] {
+    box-shadow: 0 6px 14px rgba(28, 48, 74, 0.12);
+}
+
+.trend-detail summary {
+    cursor: pointer;
+    list-style: none;
+}
+
+.trend-detail summary::after {
+    content: "+";
+    float: right;
+    color: #ff963f;
+    font-weight: 700;
+}
+
+.trend-detail[open] summary::after {
+    content: "-";
+}
+
+.trend-detail p {
+    margin-top: 10px;
+    color: #546b88;
+}
+
+/* Table compares problems, effects, and support ideas */
+.trend-table-section {
+    margin-top: 24px; /* separates the table from the dropdown notes */
+    padding: 22px; /* adds spacing around the table */
+    border: 1px solid #d5e3f2;
+    border-radius: 16px;
+    background-color: #f7fbff;
+    transition: box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+.trend-table-section:hover {
+    box-shadow: 0 4px 10px rgba(28, 48, 74, 0.08);
+}
+
+.trend-table-section h2 {
+    margin-bottom: 14px;
+    color: #1c304a;
+}
+
+.trend-table-wrap {
+    overflow-x: auto; /* allows the table to scroll sideways if needed */
+}
+
+.trend-table {
+    width: 100%; /* makes the table fill its container */
+    min-width: 720px; /* keeps table columns from becoming too narrow */
+    border-collapse: collapse; /* joins table borders neatly */
+    background-color: #ffffff;
+}
+
+.trend-table th,
+.trend-table td {
+    padding: 12px;
+    border: 1px solid #d5e3f2;
+    text-align: left;
+    vertical-align: top;
+    transition: background-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.trend-table th {
+    color: #ffffff;
+    background-color: #046b99;
+}
+
+.trend-table td:hover {
+    background-color: #fff1df;
+}
+
+.trend-card summary::-webkit-details-marker,
+.trend-detail summary::-webkit-details-marker {
+    display: none;
+}
+
+

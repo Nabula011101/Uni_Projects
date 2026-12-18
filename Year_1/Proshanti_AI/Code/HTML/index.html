@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Proshanti AI is a student wellbeing website prototype with AI chat support, stress tools, and mental health trend information.">
+    <title>Proshanti AI | Home</title>
+    <link rel="icon" type="image/png" href="../Logos_images/Logo/Proshanti_AI.png">
+    <link rel="stylesheet" href="../CSS_Java_Script/global.css">
+    <link rel="stylesheet" href="../CSS_Java_Script/index.css">
+</head>
+
+<body class="home-page">
+    <div class="site-shell">
+        <!-- Header: logo, main navigation, and login link used across the website. -->
+        <header class="site-header">
+            <a class="brand" href="index.html" aria-label="Proshanti AI home page">
+                <img class="brand-logo" src="../Logos_images/Logo/Proshanti_AI.png" alt="Proshanti AI logo">
+                <span class="brand-text">
+                    <span>Proshanti</span>
+                    <span>AI</span>
+                </span>
+            </a>
+            <nav class="main-nav" aria-label="Main navigation">
+                <ul>
+                    <li><a class="active" href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="chatbot.html">AI Chat</a></li>
+                    <li><a href="calculator.html">Stress Calculator</a></li>
+                    <li><a href="trends.html">Trends</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+            </nav>
+            <a class="login-link" href="login.html">Login</a>
+        </header>
+
+        <!-- Main content: keeps the original wireframe structure but adds more polished visual styling. -->
+        <main class="site-main">
+            <section class="home-hero">
+                <div class="hero-copy">
+                    <h1 style="letter-spacing: 0.02em;">
+                        Helping students manage stress and stay balanced.
+                    </h1>
+                    <p><em>Proshanti AI</em> is a student wellbeing website prototype that provides simple tools to
+                        manage
+                        <i>stress</i>, <i>avoid burnout</i>, and feel more in <i>control</i>.
+                    </p>
+                    <div class="button-row">
+                        <a class="button primary" href="calculator.html">Explore Tools</a>
+                        <a class="button secondary" href="chatbot.html">Start AI Chat</a>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <img src="../Logos_images/Images/home_page_Image.webp" alt="Student meditating with study items">
+                </div>
+            </section>
+
+            <section class="feature-grid" aria-label="Main website tools">
+                <a class="feature-card" href="calculator.html">
+                    <span class="icon-badge"><img src="../Logos_images/Logo/Cards/Stress_Calculator.png" alt="Stress calculator icon"></span>
+                    <h2>Stress Calculator</h2>
+                    <p>Check your stress level based on sleep, workload, and daily pressure.</p>
+                </a>
+                <a class="feature-card" href="chatbot.html">
+                    <span class="icon-badge"><img src="../Logos_images/Logo/Cards/Chatbot.png" alt="AI chat icon"></span>
+                    <h2>AI Chat Support</h2>
+                    <p>Talk about how you feel and get simple, calming suggestions.
+                    </p>
+                </a>
+                <a class="feature-card" href="trends.html">
+                    <span class="icon-badge"><img src="../Logos_images/Logo/Cards/Trends.png" alt="Mental health trends icon"></span>
+                    <h2>Mental Health Trends</h2>
+                    <p>Explore common mental health challenges students face today.</p>
+                </a>
+            </section>
+
+            <!-- Dropdown summaries: these sit below the cards so users can expand extra explanation only when needed. -->
+            <section class="mini-stats" aria-label="Homepage wellbeing explanations">
+                <details class="mini-card">
+                    <summary>Check your stress</summary>
+                    <p>Use the stress calculator to get a rough idea of how overwhelmed you might be. It considers
+                        factors like sleep, workload, and daily pressure to give a simple result. This tool is designed
+                        to help you reflect on your current state and recognise when you may need a break.</p>
+                </details>
+                <details class="mini-card">
+                    <summary>Chat in confidence</summary>
+                    <p>Try a simple AI chat where you can talk about how you're feeling in a private and low-pressure
+                        way. The chatbot provides calm, supportive responses and basic suggestions. It is designed as a
+                        safe space for students to express their thoughts without feeling judged or overwhelmed.</p>
+                </details>
+                <details class="mini-card">
+                    <summary>Explore trends</summary>
+                    <p>Explore recent mental health trends affecting students, especially after COVID-19. This section
+                        highlights common challenges such as increased anxiety, academic pressure, and sleep issues. It
+                        helps users understand that these experiences are shared by many and provides useful context
+                        behind the purpose of this website.</p>
+                </details>
+            </section>
+        </main>
+
+        <!-- Footer: privacy link and social media links, styled as a separate polished section. -->
+        <footer class="site-footer">
+            <div class="footer-meta">
+                <a href="privacy.html">Privacy Policy</a>
+                <span>&copy;2026 Proshanti AI</span>
+            </div>
+            <div class="socials" role="group" aria-label="Social media links">
+                <a href="mailto:contact@proshantiai.com" aria-label="Gmail"><img
+                        src="../Logos_images/Logo/Footer/Gmail_icon.png" alt="Gmail icon"></a>
+                <a href="https://www.linkedin.com/" aria-label="LinkedIn"><img
+                        src="../Logos_images/Logo/Footer/linkedin_icon.png" alt="LinkedIn icon"></a>
+                <a href="https://www.facebook.com/" aria-label="Facebook"><img
+                        src="../Logos_images/Logo/Footer/Facebook_icon.png" alt="Facebook icon"></a>
+                <a href="https://x.com/" aria-label="X"><img src="../Logos_images/Logo/Footer/X_Icon.png" alt="X icon"></a>
+                <a href="https://wa.me/447000000000" aria-label="WhatsApp"><img
+                        src="../Logos_images/Logo/Footer/Whatsapp_icon.png" alt="WhatsApp icon"></a>
+                <a href="https://www.instagram.com/" aria-label="Instagram"><img
+                        src="../Logos_images/Logo/Footer/Instegram_icon.png" alt="Instagram icon"></a>
+            </div>
+        </footer>
+    </div>
+    <script src="../CSS_Java_Script/script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,131 @@
+/* Contact page styles */
+
+.contact-page {
+    max-width: 1240px; /* keeps the contact page wide but controlled */
+    margin: auto; /* centres the contact content */
+}
+
+.contact-intro {
+    max-width: 760px; /* keeps intro text easy to read */
+    margin-bottom: 24px; /* adds space before the form area */
+}
+
+/* Contact grid keeps the form and information sections tidy */
+.contact-grid {
+    display: grid; /* stacks the form and help information neatly */
+    gap: 22px; /* adds space between contact sections */
+}
+
+.form-panel,
+.contact-info,
+.contact-notice {
+    padding: 24px;
+    border: 1px solid #d5e3f2;
+    border-radius: 16px;
+    background-color: #f7fbff;
+}
+
+
+.contact-notice {
+    display: flex; /* keeps the note and OK button in one line */
+    justify-content: space-between; /* moves the OK button to the right */
+    align-items: center; /* aligns note text and button vertically */
+    gap: 12px; /* adds space between note and button */
+    margin-bottom: 20px;
+    border-color: #ffb06f;
+    background-color: #fff6ed;
+}
+
+.contact-notice p {
+    margin: 0;
+}
+
+.contact-notice[hidden] {
+    display: none;
+}
+
+.contact-notice button {
+    min-width: 70px;
+    padding: 9px 18px;
+    border: 0;
+    border-radius: 16px;
+    color: #ffffff;
+    background-color: #046b99;
+    font-weight: 700;
+}
+
+/* Form fields collect the user's contact details */
+.field {
+    margin-bottom: 18px;
+}
+
+.field label {
+    display: block; /* places labels above the input fields */
+    margin-bottom: 8px; /* adds space between label and field */
+    color: #1c304a;
+    font-weight: 700;
+}
+
+.field input,
+.field textarea {
+    width: 100%; /* makes fields fill the form width */
+    padding: 12px; /* makes fields easier to type in */
+    border: 1px solid #d5e3f2;
+    border-radius: 10px;
+    font: inherit;
+}
+
+.field textarea {
+    min-height: 130px; /* gives the message box enough writing space */
+    resize: vertical; /* lets users make the message box taller */
+}
+
+.form-actions {
+    display: flex; /* controls the submit button position */
+    justify-content: flex-end; /* places the button on the right */
+}
+
+.form-message {
+    min-height: 24px;
+    margin-top: 12px;
+    color: #046b99;
+    font-weight: 700;
+}
+
+/* Contact information card gives extra help details */
+.contact-icon img {
+    width: 58px;
+    height: 58px;
+    margin-bottom: 14px;
+    object-fit: contain;
+}
+
+.contact-info h2 {
+    margin-bottom: 10px;
+    color: #1c304a;
+}
+
+.contact-info > p {
+    margin-bottom: 14px;
+    color: #546b88;
+}
+
+.detail-box {
+    margin-top: 12px; /* separates each contact detail box */
+    padding: 14px; /* adds space inside each detail box */
+    border: 1px solid #d5e3f2;
+    border-radius: 12px;
+    background-color: #ffffff;
+    transition: border-color 0.3s ease;
+}
+
+.detail-box:hover {
+    border-color: #046b99;
+}
+
+.detail-box strong {
+    display: block;
+    color: #1c304a;
+}
+
+

@@ -1,0 +1,165 @@
+/* AI chat page styles */
+
+.chat-layout {
+    max-width: 1240px; /* keeps the chat content wide but still controlled */
+    margin: auto; /* centres the chat page content */
+}
+
+/* Intro area explains what the chat page is for */
+.chat-intro {
+    display: flex; /* places the heading area and status badge beside each other */
+    justify-content: space-between; /* pushes the status badge to the right */
+    flex-wrap: wrap; /* lets the badge move down if the screen is smaller */
+    gap: 18px; /* adds space between intro items */
+    margin-bottom: 22px; /* separates the intro from the chat box */
+}
+
+.chat-status {
+    display: inline-flex; /* keeps the green dot and text in one line */
+    align-items: center; /* centres the dot and text vertically */
+    justify-content: center; /* centres the content inside the badge */
+    gap: 10px; /* adds space between the dot and Online text */
+    min-width: 100px; /* gives the badge a steady width */
+    min-height: 50px; /* gives the badge a steady height */
+    padding: 12px 24px;
+    border-radius: 20px;
+    background-color: #ffffff;
+    color: #1c304a;
+    font-weight: 700;
+    box-shadow: 0 10px 24px rgba(28, 48, 74, 0.08);
+}
+
+.chat-status::before {
+    content: "";
+    display: inline-block;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background-color: #4caf50;
+}
+
+/* Chat box contains the notice, messages, quick replies, and input form */
+.chat-shell {
+    padding: 22px; /* adds space around the chat content */
+    border: 2px solid #b7d3ec;
+    border-radius: 18px;
+    background-color: #f7fbff;
+}
+
+.notice-banner {
+    display: flex; /* keeps the note text and button in one row */
+    justify-content: space-between; /* places the OK button on the right */
+    flex-wrap: wrap; /* allows the button to drop if space is too small */
+    gap: 12px; /* adds space between the note and button */
+    padding: 14px;
+    border: 1px solid #ffb06f;
+    border-radius: 14px;
+    background-color: #fff6ed;
+}
+
+.notice-banner[hidden] {
+    display: none;
+}
+
+.notice-button,
+.send-button {
+    padding: 10px 18px;
+    border: 0;
+    border-radius: 16px;
+    color: #ffffff;
+    background-color: #046b99;
+    font-weight: 700;
+}
+
+.quick-replies {
+    display: flex; /* places quick reply buttons in a row */
+    flex-wrap: wrap; /* allows quick replies to move to the next line */
+    gap: 10px; /* keeps quick reply buttons separated */
+    margin-top: 18px;
+}
+
+.quick-replies button {
+    padding: 9px 14px;
+    border: 1px solid #d5e3f2;
+    border-radius: 18px;
+    background-color: #ffffff;
+    color: #1c304a;
+    font-weight: 700;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.quick-replies button:hover {
+    background-color: #e8f3ff;
+    transform: translateY(-2px);
+}
+
+/* Messages are shown like a simple conversation */
+.chat-thread {
+    display: grid; /* stacks chat messages neatly */
+    gap: 18px; /* adds space between messages */
+    max-height: 330px; /* keeps the chat area from becoming too tall */
+    margin: 24px 0; /* separates messages from other chat parts */
+    overflow-y: auto; /* lets the chat scroll when there are many messages */
+}
+
+.chat-message {
+    display: grid; /* places avatar and message bubble beside each other */
+    grid-template-columns: 52px minmax(180px, 1fr); /* gives the avatar a fixed space */
+    gap: 14px; /* adds space between avatar and message */
+    align-items: center; /* aligns the avatar and bubble */
+}
+
+.chat-message.user {
+    grid-template-columns: minmax(180px, 1fr) 52px;
+}
+
+.chat-avatar {
+    width: 46px;
+    height: 46px;
+    object-fit: contain;
+}
+
+.chat-message.user .chat-avatar {
+    grid-column: 2;
+}
+
+.chat-message.user .bubble {
+    grid-column: 1;
+    grid-row: 1;
+}
+
+.bubble {
+    padding: 14px 18px;
+    border: 1px solid #d5e3f2;
+    border-radius: 18px;
+    background-color: #ffffff;
+    font-weight: 700;
+    font-style: italic;
+    transition: box-shadow 0.3s ease, transform 0.3s ease;
+}
+
+.bubble:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 18px rgba(28, 48, 74, 0.12);
+}
+
+.chat-message.user .bubble {
+    color: #ffffff;
+    background-color: #046b99;
+}
+
+/* Form lets the user type a message */
+.chat-input-row {
+    display: flex; /* places the input and send button in one row */
+    flex-wrap: wrap; /* lets the button wrap if needed */
+    gap: 12px; /* adds space between input and button */
+}
+
+.chat-form input {
+    flex: 1;
+    min-width: 220px;
+    padding: 14px;
+    border: 1px solid #d5e3f2;
+    border-radius: 12px;
+    font: inherit;
+}

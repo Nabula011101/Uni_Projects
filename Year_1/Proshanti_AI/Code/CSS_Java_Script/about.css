@@ -1,0 +1,137 @@
+/* About page styles */
+
+.about-main {
+    background-color: #eef7ff; /* gives the about page a softer blue section like the wireframe */
+    background-image: url("../Logos_images/Images/about_us_Image.webp"); /* places the plant image behind the top content */
+    background-repeat: no-repeat; /* keeps the image from repeating */
+    background-position: center top 92px; /* places the image closer to the middle behind the heading and cards */
+    background-size: 360px auto; /* keeps the image visible without taking over the whole page */
+}
+
+.center-intro {
+    max-width: 900px; /* keeps the intro text from becoming too wide */
+    margin: 0 auto 24px; /* centres the intro area */
+    text-align: center; /* places heading and intro text in the middle */
+}
+
+.center-intro .intro-text {
+    margin: auto;
+}
+
+/* Summary cards explain the main aims of the website */
+.about-grid {
+    display: grid; /* lays the about cards out in columns */
+    grid-template-columns: repeat(3, 1fr); /* keeps three cards in each row */
+    gap: 18px; /* adds equal spacing between cards */
+}
+
+.info-card {
+    display: grid; /* places the icon and text side by side */
+    grid-template-columns: 70px 1fr; /* gives the icon its own column */
+    align-items: center; /* aligns the icon with the text */
+    gap: 14px; /* adds space between icon and text */
+    padding: 20px; /* adds space inside the card */
+    border: 1px solid #d5e3f2;
+    border-radius: 16px;
+    background-color: rgba(255, 255, 255, 0.84); /* adds slight transparency so the background image shows softly */
+    backdrop-filter: blur(1px); /* softens the image behind the card without making the code too complex */
+    text-decoration: none;
+    transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease; /* makes the hover effect smoother */
+}
+
+.info-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 14px rgba(28, 48, 74, 0.10);
+}
+
+.info-card img {
+    width: 60px;
+    height: 60px;
+    object-fit: contain;
+}
+
+.info-card h2 {
+    margin-bottom: 6px;
+    color: #1c304a;
+    font-size: 21px;
+}
+
+.info-card p {
+    color: #546b88;
+}
+
+/* Details section uses a softer style because these are dropdown menus */
+.details-grid {
+    display: grid; /* stacks the dropdown panels neatly */
+    gap: 18px; /* adds space between dropdowns */
+    margin-top: 28px; /* separates dropdowns from the cards */
+}
+
+.detail-panel {
+    padding: 22px;
+    border: 1px solid #d5e3f2;
+    border-radius: 16px;
+    background-color: #f7fbff;
+    transition: background-color 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+.detail-panel[open] {
+    box-shadow: 0 6px 14px rgba(28, 48, 74, 0.12);
+}
+
+.detail-panel summary {
+    cursor: pointer;
+    color: #1c304a;
+    font-size: 21px;
+    font-weight: 700;
+    list-style: none;
+}
+
+.detail-panel p {
+    margin-top: 12px;
+    color: #546b88;
+}
+
+/* Platform section summarises what the website offers */
+.platform-offers {
+    display: grid; /* separates the heading text from the list */
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); /* adjusts the columns based on available space */
+    gap: 18px; /* keeps space between the two sections */
+    margin-top: 26px; /* separates this section from the dropdowns */
+    padding: 22px; /* adds inner spacing */
+    border: 1px solid #d5e3f2;
+    border-radius: 16px;
+    background-color: #f7fbff;
+}
+
+.platform-offers h2 {
+    color: #1c304a;
+}
+
+.platform-offers p {
+    color: #546b88;
+}
+
+.platform-offers ul {
+    padding-left: 22px;
+}
+
+.platform-offers ul ul {
+    margin-top: 6px;
+}
+
+/* Plus sign shows that the about sections can open */
+.detail-panel summary::after {
+    content: "+";
+    float: right;
+    color: #ff963f;
+    font-weight: 700;
+}
+
+.detail-panel[open] summary::after {
+    content: "-";
+}
+
+.detail-panel summary::-webkit-details-marker {
+    display: none;
+}

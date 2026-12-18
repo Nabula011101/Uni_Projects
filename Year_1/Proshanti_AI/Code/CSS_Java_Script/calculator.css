@@ -1,0 +1,179 @@
+/* Stress calculator page styles */
+
+.calculator-page {
+    max-width: 1240px; /* keeps the calculator wide enough for the form and image */
+    margin: auto; /* centres the calculator page */
+}
+
+/* Warning message explains that the calculator is only a prototype */
+.calculator-disclaimer,
+.calculator-panel,
+.result-panel {
+    padding: 22px; /* adds space inside the panels */
+    border: 1px solid #d5e3f2;
+    border-radius: 16px;
+    background-color: #f7fbff;
+}
+
+.calculator-panel {
+    transition: box-shadow 0.3s ease, transform 0.3s ease; /* makes panel hover smooth */
+}
+
+.calculator-panel:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 14px rgba(28, 48, 74, 0.10);
+}
+
+.calculator-disclaimer {
+    display: flex; /* keeps the note and OK button on one row */
+    justify-content: space-between; /* moves the OK button to the right */
+    gap: 12px; /* adds space between text and button */
+    margin-bottom: 22px; /* separates the note from the calculator content */
+    border-color: #ffb06f;
+    background-color: #fff6ed;
+}
+
+.calculator-disclaimer[hidden] {
+    display: none;
+}
+
+.disclaimer-ok {
+    min-width: 70px;
+    border: 0;
+    border-radius: 18px;
+    color: #ffffff;
+    background-color: #046b99;
+    font-weight: 700;
+}
+
+.calculator-intro {
+    margin-bottom: 24px;
+}
+
+.calculator-intro p {
+    color: #546b88;
+}
+
+/* Form and picture sit beside each other when there is space */
+.calculator-layout {
+    display: grid; /* places the calculator form and image side by side */
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); /* stacks layout if there is less space */
+    gap: 20px; /* adds space between form and image */
+}
+
+.calculator-panel h2 {
+    margin-bottom: 18px;
+    color: #1c304a;
+}
+
+fieldset {
+    margin-bottom: 22px;
+    border: 0;
+}
+
+legend,
+.range-row label {
+    display: block;
+    margin-bottom: 10px;
+    color: #1c304a;
+    font-weight: 700;
+}
+
+.option-grid {
+    display: grid; /* arranges answer choices evenly */
+    grid-template-columns: repeat(auto-fit, minmax(95px, 1fr)); /* keeps option buttons flexible */
+    gap: 10px; /* adds space between answer choices */
+}
+
+.option-pill input {
+    margin-right: 6px;
+}
+
+/* Question answer buttons get a small hover effect */
+.option-pill span {
+    display: inline-block; /* lets the whole option look like a button */
+    width: 100%; /* fills the option grid cell */
+    padding: 10px; /* makes each option easier to click */
+    border: 1px solid #d5e3f2;
+    border-radius: 18px;
+    background-color: #ffffff;
+    text-align: center;
+    font-weight: 700;
+    transition: background-color 0.3s ease, color 0.3s ease, box-shadow 0.3s ease, transform 0.3s ease;
+}
+
+.option-pill:hover span {
+    border-color: #5fa6d6;
+    background-color: #d7ecff;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 10px rgba(28, 48, 74, 0.10);
+}
+
+.option-pill input:checked + span {
+    color: #ffffff;
+    background-color: #046b99;
+}
+
+input[type="range"] {
+    width: 100%;
+    accent-color: #046b99;
+}
+
+.range-labels {
+    display: flex; /* puts Low and High labels on one row */
+    justify-content: space-between; /* places labels at opposite ends */
+    margin-top: 8px;
+    color: #546b88;
+}
+
+.calculator-panel .primary {
+    width: 100%;
+    margin-top: 10px;
+}
+
+/* Calculator image is plain like the homepage illustration */
+.calculator-visual {
+    display: flex; /* centres the calculator image */
+    align-items: center; /* centres the image vertically */
+    justify-content: center; /* centres the image horizontally */
+    padding: 10px;
+}
+
+.calculator-visual img {
+    max-height: 390px;
+    object-fit: contain;
+}
+
+/* Result section updates when JavaScript calculates the score */
+.result-panel {
+    display: grid;
+    gap: 16px;
+    margin-top: 20px;
+}
+
+.result-label {
+    display: inline-block;
+    margin-bottom: 8px;
+    color: #7a4c1a;
+    font-weight: 700;
+}
+
+.result-panel h2 {
+    color: #1c304a;
+}
+
+.meter {
+    height: 14px; /* controls the thickness of the stress bar */
+    margin-top: 10px;
+    border-radius: 20px;
+    background-color: #d5e3f2;
+    overflow: hidden;
+}
+
+.meter span {
+    display: block; /* lets the coloured bar fill the meter */
+    width: 54%; /* starting width before JavaScript updates it */
+    height: 100%; /* fills the full height of the meter */
+    background: linear-gradient(to right, #ffb06f, #2d7edd);
+}
+
